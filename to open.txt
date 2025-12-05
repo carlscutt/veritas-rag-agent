@@ -1,0 +1,9 @@
+python -m venv .venv
+.\.venv\Scripts\activate
+
+py -3.11 -m venv .venv
+.\.venv\Scripts\activate
+
+pip install ollama chromadb google-generativeai
+
+python.exe -m pip install --upgrade pip
